@@ -4,7 +4,7 @@
 **Live app:** https://ajaia-ai-doc-editor.vercel.app
 **Google Drive folder:** https://drive.google.com/drive/folders/1jGOHxgWJtjvrG8trfqovN_ZxKhur5ZhH?usp=sharing
 **Source code:** https://github.com/muhammad-waqar-dev/Ajaia.ai-Doc-Editor
-**Walkthrough video:** see `VIDEO_URL.txt`
+**Walkthrough video:** https://www.loom.com/share/1bdc56ca64e745c6b641b28e1a70ae39
 
 ## Test accounts (password `password123`)
 
