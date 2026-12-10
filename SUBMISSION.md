@@ -2,6 +2,8 @@
 
 **Candidate:** Muhammad Waqar
 **Live app:** https://ajaia-ai-doc-editor.vercel.app
+**Google Drive folder:** https://drive.google.com/drive/folders/1jGOHxgWJtjvrG8trfqovN_ZxKhur5ZhH?usp=sharing
+**Source code:** https://github.com/muhammad-waqar-dev/Ajaia.ai-Doc-Editor
 **Walkthrough video:** see `VIDEO_URL.txt`
 
 ## Test accounts (password `password123`)
