@@ -2,7 +2,7 @@
 
 A small full-stack editor inspired by Google Docs. You can create, edit, import, share and export rich-text documents, with an owner / editor / viewer access model enforced on the server.
 
-**Live app:** `LIVE_URL_PLACEHOLDER`
+**Live app:** https://ajaia-ai-doc-editor.vercel.app
 
 ## Demo accounts
 

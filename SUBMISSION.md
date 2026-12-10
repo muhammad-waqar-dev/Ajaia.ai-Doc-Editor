@@ -1,7 +1,7 @@
 # Submission: Ajaia Full Stack Product Engineer assessment
 
 **Candidate:** Muhammad Waqar
-**Live app:** `LIVE_URL_PLACEHOLDER`
+**Live app:** https://ajaia-ai-doc-editor.vercel.app
 **Walkthrough video:** see `VIDEO_URL.txt`
 
 ## Test accounts (password `password123`)
